@@ -122,6 +122,110 @@
       "url": "https://github.com/PowerShell/PowerShellEditorServices/releases/download/v4.7.0/PowerShellEditorServices.zip",
       "sha256": "5084f0326cc88539e9d880b08f6c52ce5be4672bb8ecee8921e35f8895a6b9d7",
       "entry": "PowerShellEditorServices/Start-EditorServices.ps1"
+    },
+    {
+      "id": "ty",
+      "name": "ty (Python)",
+      "kind": "stdio",
+      "language": "python",
+      "extensions": [
+        "py",
+        "pyi"
+      ],
+      "version": "1.5.0",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-macos-arm64-1/ty-1.5.0-macos-arm64.zip",
+      "sha256": "437b6152db8a90a3591a19ecf83ee5bc0613020689fa89fcfda985124a2e02e8",
+      "entry": "ty-aarch64-apple-darwin/ty",
+      "args": [
+        "server"
+      ]
+    },
+    {
+      "id": "oxlint",
+      "name": "Oxlint (JavaScript / TypeScript)",
+      "kind": "stdio",
+      "language": "typescript",
+      "extensions": [
+        "ts",
+        "tsx",
+        "mts",
+        "cts",
+        "js",
+        "jsx",
+        "cjs",
+        "mjs"
+      ],
+      "version": "1.100.0",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-macos-arm64-1/oxlint-1.100.0-macos-arm64.zip",
+      "sha256": "371ffff387bbd9dd0a7502de10a92e6330393c22ee49b254a2e37b813560ec43",
+      "entry": "oxlint-aarch64-apple-darwin",
+      "args": [
+        "--lsp"
+      ]
+    },
+    {
+      "id": "lua-language-server",
+      "name": "Lua Language Server",
+      "kind": "stdio",
+      "language": "lua",
+      "extensions": [
+        "lua"
+      ],
+      "version": "3.19.4",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-macos-arm64-1/lua-language-server-3.19.4-macos-arm64.zip",
+      "sha256": "1a2f8705522f534aa6d1dd97eb571dc3d379bf4c750f2b9f936993f04998f4c6",
+      "entry": "bin/lua-language-server",
+      "args": [
+        "--logpath=~/Library/Caches/AriaPad/LuaLS/log",
+        "--metapath=~/Library/Caches/AriaPad/LuaLS/meta"
+      ]
+    },
+    {
+      "id": "tombi",
+      "name": "Tombi (TOML)",
+      "kind": "stdio",
+      "language": "toml",
+      "extensions": [
+        "toml"
+      ],
+      "version": "1.12.10",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-macos-arm64-1/tombi-1.12.10-macos-arm64.zip",
+      "sha256": "8c4cbb1ee78c17e6b2be83cf8cbb7c84f50e5ee8fbaa08f3ec28708451060864",
+      "entry": "tombi-cli-1.12.10-aarch64-apple-darwin/tombi",
+      "args": [
+        "lsp",
+        "--stdio"
+      ]
+    },
+    {
+      "id": "sqruff",
+      "name": "sqruff (SQL)",
+      "kind": "stdio",
+      "language": "sql",
+      "extensions": [
+        "sql"
+      ],
+      "version": "0.45.0",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-macos-arm64-1/sqruff-0.45.0-macos-arm64.zip",
+      "sha256": "7e0776c1521ccc1bdfec04ebd5fb80b5cc01ba69c6d39a7b2f0fa20667b52d94",
+      "entry": "sqruff",
+      "args": [
+        "lsp"
+      ]
+    },
+    {
+      "id": "zls",
+      "name": "ZLS (Zig)",
+      "kind": "stdio",
+      "language": "zig",
+      "extensions": [
+        "zig"
+      ],
+      "version": "0.17.1",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-macos-arm64-1/zls-0.17.1-macos-arm64.zip",
+      "sha256": "7ac8fd6bdf0ffd4b0e7c9a50ac0d6b70ebec57af55caa6da574f7aabbe4de121",
+      "entry": "zls",
+      "args": []
     }
   ]
 }
