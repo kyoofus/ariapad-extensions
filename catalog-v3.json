@@ -557,6 +557,35 @@
       },
       "sha256": "d61f1ec69aa2de4dfca546307fe53e3532805c9abe3f4bdc78e5cf92d92cf886",
       "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/web-frameworks-arm64-1/svelte-language-server-0.19.3-macos-arm64.zip"
+    },
+    {
+      "id": "eslint",
+      "name": "ESLint Language Server",
+      "language": "typescript",
+      "version": "4.10.0+ariapad.1",
+      "kind": "stdio",
+      "extensions": [
+        "js",
+        "jsx",
+        "mjs",
+        "cjs",
+        "ts",
+        "tsx",
+        "mts",
+        "cts",
+        "vue",
+        "svelte"
+      ],
+      "args": [
+        "--stdio"
+      ],
+      "entry": "node_modules/vscode-langservers-extracted/bin/vscode-eslint-language-server",
+      "runtime": {
+        "id": "node",
+        "version": "24.24.0"
+      },
+      "sha256": "b0dd1891c5a021c48b2abaf7c3347ade996be332808eb63a2d35b8ebb2baf367",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/eslint-arm64-1/eslint-4.10.0-ariapad.1-macos-arm64.zip"
     }
   ]
 }
