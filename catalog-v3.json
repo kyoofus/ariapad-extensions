@@ -1,0 +1,461 @@
+{
+  "schema": 3,
+  "packages": [
+    {
+      "id": "powershell",
+      "name": "PowerShell",
+      "language": "powershell",
+      "extensions": [
+        "ps1",
+        "psm1",
+        "psd1"
+      ],
+      "filenames": [],
+      "kind": "embedded",
+      "version": "1.0.0"
+    },
+    {
+      "id": "svelte",
+      "name": "Svelte",
+      "language": "svelte",
+      "extensions": [
+        "svelte"
+      ],
+      "filenames": [],
+      "kind": "embedded",
+      "version": "1.0.0"
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin",
+      "language": "kotlin",
+      "extensions": [
+        "kt",
+        "kts"
+      ],
+      "filenames": [],
+      "kind": "embedded",
+      "version": "1.0.0"
+    },
+    {
+      "id": "lua",
+      "name": "Lua",
+      "language": "lua",
+      "extensions": [
+        "lua"
+      ],
+      "filenames": [],
+      "kind": "embedded",
+      "version": "1.0.0"
+    },
+    {
+      "id": "astro",
+      "name": "Astro",
+      "language": "astro",
+      "extensions": [
+        "astro"
+      ],
+      "filenames": [],
+      "kind": "embedded",
+      "version": "1.0.0"
+    },
+    {
+      "id": "make",
+      "name": "Make",
+      "language": "make",
+      "extensions": [
+        "mk"
+      ],
+      "filenames": [
+        "Makefile"
+      ],
+      "kind": "embedded",
+      "version": "1.0.0"
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "language": "zig",
+      "extensions": [
+        "zig"
+      ],
+      "filenames": [],
+      "kind": "embedded",
+      "version": "1.0.0"
+    },
+    {
+      "id": "rust-analyzer",
+      "name": "rust-analyzer",
+      "kind": "builtin",
+      "language": "rust",
+      "extensions": [
+        "rs"
+      ],
+      "version": "0.0.0"
+    },
+    {
+      "id": "powershell-editor-services",
+      "name": "PowerShell Editor Services",
+      "kind": "powershell",
+      "language": "powershell",
+      "extensions": [
+        "ps1",
+        "psm1",
+        "psd1"
+      ],
+      "version": "4.6.0",
+      "url": "https://github.com/PowerShell/PowerShellEditorServices/releases/download/v4.6.0/PowerShellEditorServices.zip",
+      "sha256": "0d91898f73d4faeb64291336f6386f0c890a933df012827571adf7008480a04a",
+      "entry": "PowerShellEditorServices/Start-EditorServices.ps1"
+    },
+    {
+      "id": "powershell-editor-services",
+      "name": "PowerShell Editor Services",
+      "kind": "powershell",
+      "language": "powershell",
+      "extensions": [
+        "ps1",
+        "psm1",
+        "psd1"
+      ],
+      "version": "4.7.0",
+      "url": "https://github.com/PowerShell/PowerShellEditorServices/releases/download/v4.7.0/PowerShellEditorServices.zip",
+      "sha256": "5084f0326cc88539e9d880b08f6c52ce5be4672bb8ecee8921e35f8895a6b9d7",
+      "entry": "PowerShellEditorServices/Start-EditorServices.ps1"
+    },
+    {
+      "id": "ty",
+      "name": "ty (Python)",
+      "kind": "stdio",
+      "language": "python",
+      "extensions": [
+        "py",
+        "pyi"
+      ],
+      "version": "1.5.0",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-macos-arm64-1/ty-1.5.0-macos-arm64.zip",
+      "sha256": "437b6152db8a90a3591a19ecf83ee5bc0613020689fa89fcfda985124a2e02e8",
+      "entry": "ty-aarch64-apple-darwin/ty",
+      "args": [
+        "server"
+      ]
+    },
+    {
+      "id": "oxlint",
+      "name": "Oxlint (JavaScript / TypeScript)",
+      "kind": "stdio",
+      "language": "typescript",
+      "extensions": [
+        "ts",
+        "tsx",
+        "mts",
+        "cts",
+        "js",
+        "jsx",
+        "cjs",
+        "mjs"
+      ],
+      "version": "1.100.0",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-macos-arm64-1/oxlint-1.100.0-macos-arm64.zip",
+      "sha256": "371ffff387bbd9dd0a7502de10a92e6330393c22ee49b254a2e37b813560ec43",
+      "entry": "oxlint-aarch64-apple-darwin",
+      "args": [
+        "--lsp"
+      ]
+    },
+    {
+      "id": "lua-language-server",
+      "name": "Lua Language Server",
+      "kind": "stdio",
+      "language": "lua",
+      "extensions": [
+        "lua"
+      ],
+      "version": "3.19.4",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-macos-arm64-1/lua-language-server-3.19.4-macos-arm64.zip",
+      "sha256": "1a2f8705522f534aa6d1dd97eb571dc3d379bf4c750f2b9f936993f04998f4c6",
+      "entry": "bin/lua-language-server",
+      "args": [
+        "--logpath=~/Library/Caches/AriaPad/LuaLS/log",
+        "--metapath=~/Library/Caches/AriaPad/LuaLS/meta"
+      ]
+    },
+    {
+      "id": "tombi",
+      "name": "Tombi (TOML)",
+      "kind": "stdio",
+      "language": "toml",
+      "extensions": [
+        "toml"
+      ],
+      "version": "1.12.10",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-macos-arm64-1/tombi-1.12.10-macos-arm64.zip",
+      "sha256": "8c4cbb1ee78c17e6b2be83cf8cbb7c84f50e5ee8fbaa08f3ec28708451060864",
+      "entry": "tombi-cli-1.12.10-aarch64-apple-darwin/tombi",
+      "args": [
+        "lsp",
+        "--stdio"
+      ]
+    },
+    {
+      "id": "sqruff",
+      "name": "sqruff (SQL)",
+      "kind": "stdio",
+      "language": "sql",
+      "extensions": [
+        "sql"
+      ],
+      "version": "0.45.0",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-macos-arm64-1/sqruff-0.45.0-macos-arm64.zip",
+      "sha256": "7e0776c1521ccc1bdfec04ebd5fb80b5cc01ba69c6d39a7b2f0fa20667b52d94",
+      "entry": "sqruff",
+      "args": [
+        "lsp"
+      ]
+    },
+    {
+      "id": "zls",
+      "name": "ZLS (Zig)",
+      "kind": "stdio",
+      "language": "zig",
+      "extensions": [
+        "zig"
+      ],
+      "version": "0.17.1",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-macos-arm64-1/zls-0.17.1-macos-arm64.zip",
+      "sha256": "7ac8fd6bdf0ffd4b0e7c9a50ac0d6b70ebec57af55caa6da574f7aabbe4de121",
+      "entry": "zls",
+      "args": []
+    },
+    {
+      "id": "typescript-native",
+      "name": "TypeScript Native (JavaScript / TypeScript)",
+      "language": "typescript",
+      "version": "7.0.2",
+      "kind": "stdio",
+      "extensions": [
+        "ts",
+        "tsx",
+        "mts",
+        "cts",
+        "js",
+        "jsx",
+        "cjs",
+        "mjs"
+      ],
+      "args": [
+        "--lsp",
+        "--stdio"
+      ],
+      "entry": "package/lib/tsc",
+      "sha256": "bff5428d85a1c5a3a325f74cd8fef2de869238bfd64956cd67d4687ef666f315",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/typescript-native-7.0.2/typescript-native-7.0.2-macos-arm64.zip"
+    },
+    {
+      "id": "vscode-html",
+      "name": "HTML Language Server",
+      "language": "html",
+      "version": "4.10.0",
+      "kind": "stdio",
+      "extensions": [
+        "html",
+        "htm"
+      ],
+      "args": [
+        "--stdio"
+      ],
+      "entry": "launch",
+      "sha256": "efd3e34a387474e12665ff833c2260ae7d98ed1c690b077fdae43d4665c8450c",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-web-shell-macos-arm64-1/vscode-html-4.10.0-macos-arm64.zip"
+    },
+    {
+      "id": "vscode-css",
+      "name": "CSS Language Server",
+      "language": "css",
+      "version": "4.10.0",
+      "kind": "stdio",
+      "extensions": [
+        "css"
+      ],
+      "args": [
+        "--stdio"
+      ],
+      "entry": "launch",
+      "sha256": "db8ad5881dbc3a5bb0c46c68836d4bac5a1f58979667e39ffcc43ae7f1f9d92a",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-web-shell-macos-arm64-1/vscode-css-4.10.0-macos-arm64.zip"
+    },
+    {
+      "id": "vscode-json",
+      "name": "JSON Language Server",
+      "language": "json",
+      "version": "4.10.0",
+      "kind": "stdio",
+      "extensions": [
+        "json"
+      ],
+      "args": [
+        "--stdio"
+      ],
+      "entry": "launch",
+      "sha256": "4334d2bce4949036accbd5d37330b17adac214249670f0f539ea774a152bd22d",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-web-shell-macos-arm64-1/vscode-json-4.10.0-macos-arm64.zip"
+    },
+    {
+      "id": "yaml-language-server",
+      "name": "YAML Language Server",
+      "language": "yaml",
+      "version": "2.0.0",
+      "kind": "stdio",
+      "extensions": [
+        "yaml",
+        "yml"
+      ],
+      "args": [
+        "--stdio"
+      ],
+      "entry": "launch",
+      "sha256": "729e1cdbe54c4b7ade13ebfc6e34fc54b03f7c833551aeccbdd9c795eeb50712",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-web-shell-macos-arm64-1/yaml-language-server-2.0.0-macos-arm64.zip"
+    },
+    {
+      "id": "bash-language-server",
+      "name": "Bash Language Server",
+      "language": "shellscript",
+      "version": "5.8.1",
+      "kind": "stdio",
+      "extensions": [
+        "sh",
+        "bash"
+      ],
+      "args": [
+        "start"
+      ],
+      "entry": "launch",
+      "sha256": "c01583443b6c40efe023c980c33c52682364972933d9f69c7cd7b0e07a8975b8",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-web-shell-macos-arm64-1/bash-language-server-5.8.1-macos-arm64.zip",
+      "filenames": [
+        ".bashrc",
+        ".bash_profile",
+        ".bash_logout"
+      ]
+    },
+    {
+      "id": "node",
+      "name": "Node.js",
+      "language": "node",
+      "kind": "runtime",
+      "version": "24.24.0",
+      "entry": "bin/node",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/shared-node-24.24.0-1/node-24.24.0-macos-arm64.zip",
+      "sha256": "1e0101532bd72f12a1f7f464c62c807133af7a34fb6a6fdf6218b3d322d37cc0"
+    },
+    {
+      "id": "vscode-html",
+      "name": "HTML Language Server",
+      "language": "html",
+      "version": "4.10.0+shared.1",
+      "kind": "stdio",
+      "extensions": [
+        "html",
+        "htm"
+      ],
+      "args": [
+        "--stdio"
+      ],
+      "entry": "node_modules/vscode-langservers-extracted/bin/vscode-html-language-server",
+      "sha256": "a97dc7420ab6e298b1074729e54409b72b0b124d62d93e8011de6409d6335391",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/shared-node-24.24.0-1/vscode-html-4.10.0-shared.1-macos-arm64.zip",
+      "runtime": {
+        "id": "node",
+        "version": "24.24.0"
+      }
+    },
+    {
+      "id": "vscode-css",
+      "name": "CSS Language Server",
+      "language": "css",
+      "version": "4.10.0+shared.1",
+      "kind": "stdio",
+      "extensions": [
+        "css"
+      ],
+      "args": [
+        "--stdio"
+      ],
+      "entry": "node_modules/vscode-langservers-extracted/bin/vscode-css-language-server",
+      "sha256": "cdca24a6762b3bc54ac437f7d9618be576b1ea77d0b2ff8848dc2b5bb0cd906e",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/shared-node-24.24.0-1/vscode-css-4.10.0-shared.1-macos-arm64.zip",
+      "runtime": {
+        "id": "node",
+        "version": "24.24.0"
+      }
+    },
+    {
+      "id": "vscode-json",
+      "name": "JSON Language Server",
+      "language": "json",
+      "version": "4.10.0+shared.1",
+      "kind": "stdio",
+      "extensions": [
+        "json"
+      ],
+      "args": [
+        "--stdio"
+      ],
+      "entry": "node_modules/vscode-langservers-extracted/bin/vscode-json-language-server",
+      "sha256": "ed2be9aa870546f3bc94e5cf0e86ef0441e7aa7c775b35a12a1cbc24bee05ebd",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/shared-node-24.24.0-1/vscode-json-4.10.0-shared.1-macos-arm64.zip",
+      "runtime": {
+        "id": "node",
+        "version": "24.24.0"
+      }
+    },
+    {
+      "id": "yaml-language-server",
+      "name": "YAML Language Server",
+      "language": "yaml",
+      "version": "2.0.0+shared.1",
+      "kind": "stdio",
+      "extensions": [
+        "yaml",
+        "yml"
+      ],
+      "args": [
+        "--stdio"
+      ],
+      "entry": "node_modules/yaml-language-server/bin/yaml-language-server",
+      "sha256": "3264ec2a838fb62242b2d8d1e0eeb74219b59f6cdda3ca30f92e03aabae2630e",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/shared-node-24.24.0-1/yaml-language-server-2.0.0-shared.1-macos-arm64.zip",
+      "runtime": {
+        "id": "node",
+        "version": "24.24.0"
+      }
+    },
+    {
+      "id": "bash-language-server",
+      "name": "Bash Language Server",
+      "language": "shellscript",
+      "version": "5.8.1+shared.1",
+      "kind": "stdio",
+      "extensions": [
+        "sh",
+        "bash"
+      ],
+      "args": [
+        "start"
+      ],
+      "entry": "node_modules/bash-language-server/out/cli.js",
+      "sha256": "2474d3f949ddb6edb82a56ca9d876b4d4228ab525e17d8c6c4d48f934020391b",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/shared-node-24.24.0-1/bash-language-server-5.8.1-shared.1-macos-arm64.zip",
+      "filenames": [
+        ".bashrc",
+        ".bash_profile",
+        ".bash_logout"
+      ],
+      "runtime": {
+        "id": "node",
+        "version": "24.24.0"
+      }
+    }
+  ]
+}
