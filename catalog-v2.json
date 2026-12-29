@@ -250,6 +250,94 @@
       "entry": "package/lib/tsc",
       "sha256": "bff5428d85a1c5a3a325f74cd8fef2de869238bfd64956cd67d4687ef666f315",
       "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/typescript-native-7.0.2/typescript-native-7.0.2-macos-arm64.zip"
+    },
+    {
+      "id": "vscode-html",
+      "name": "HTML Language Server",
+      "language": "html",
+      "version": "4.10.0",
+      "kind": "stdio",
+      "extensions": [
+        "html",
+        "htm"
+      ],
+      "args": [
+        "--stdio"
+      ],
+      "entry": "launch",
+      "sha256": "efd3e34a387474e12665ff833c2260ae7d98ed1c690b077fdae43d4665c8450c",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-web-shell-macos-arm64-1/vscode-html-4.10.0-macos-arm64.zip"
+    },
+    {
+      "id": "vscode-css",
+      "name": "CSS Language Server",
+      "language": "css",
+      "version": "4.10.0",
+      "kind": "stdio",
+      "extensions": [
+        "css"
+      ],
+      "args": [
+        "--stdio"
+      ],
+      "entry": "launch",
+      "sha256": "db8ad5881dbc3a5bb0c46c68836d4bac5a1f58979667e39ffcc43ae7f1f9d92a",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-web-shell-macos-arm64-1/vscode-css-4.10.0-macos-arm64.zip"
+    },
+    {
+      "id": "vscode-json",
+      "name": "JSON Language Server",
+      "language": "json",
+      "version": "4.10.0",
+      "kind": "stdio",
+      "extensions": [
+        "json"
+      ],
+      "args": [
+        "--stdio"
+      ],
+      "entry": "launch",
+      "sha256": "4334d2bce4949036accbd5d37330b17adac214249670f0f539ea774a152bd22d",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-web-shell-macos-arm64-1/vscode-json-4.10.0-macos-arm64.zip"
+    },
+    {
+      "id": "yaml-language-server",
+      "name": "YAML Language Server",
+      "language": "yaml",
+      "version": "2.0.0",
+      "kind": "stdio",
+      "extensions": [
+        "yaml",
+        "yml"
+      ],
+      "args": [
+        "--stdio"
+      ],
+      "entry": "launch",
+      "sha256": "729e1cdbe54c4b7ade13ebfc6e34fc54b03f7c833551aeccbdd9c795eeb50712",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-web-shell-macos-arm64-1/yaml-language-server-2.0.0-macos-arm64.zip"
+    },
+    {
+      "id": "bash-language-server",
+      "name": "Bash Language Server",
+      "language": "shellscript",
+      "version": "5.8.1",
+      "kind": "stdio",
+      "extensions": [
+        "sh",
+        "bash"
+      ],
+      "args": [
+        "start"
+      ],
+      "entry": "launch",
+      "sha256": "c01583443b6c40efe023c980c33c52682364972933d9f69c7cd7b0e07a8975b8",
+      "url": "https://github.com/kyoofus/ariapad-extensions/releases/download/lsp-web-shell-macos-arm64-1/bash-language-server-5.8.1-macos-arm64.zip",
+      "filenames": [
+        ".bashrc",
+        ".bash_profile",
+        ".bash_logout"
+      ]
     }
   ]
 }
